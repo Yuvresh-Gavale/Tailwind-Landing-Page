@@ -44,7 +44,7 @@ index.html – Main HTML file - https://github.com/Yuvresh-Gavale/Tailwind-Landi
 
 input.css – Tailwind CSS input file - https://github.com/Yuvresh-Gavale/Tailwind-Landing-Page/blob/main/Tailwind%20Hero%20Landing%20Page/input.css
 
-output.css – Generated CSS file - 
+output.css – Generated CSS file - https://github.com/Yuvresh-Gavale/Tailwind-Landing-Page/blob/main/Tailwind%20Hero%20Landing%20Page/output.css
 ## 💻 Getting Started
 
 1. Clone this repository:
