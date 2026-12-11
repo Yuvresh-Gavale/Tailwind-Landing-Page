@@ -40,7 +40,7 @@ Project/
 ```
 📂 Project Files
 
-index.html – Main HTML file - 
+index.html – Main HTML file - https://github.com/Yuvresh-Gavale/Tailwind-Landing-Page/blob/main/Tailwind%20Hero%20Landing%20Page/index.html
 
 input.css – Tailwind CSS input file - 
 
