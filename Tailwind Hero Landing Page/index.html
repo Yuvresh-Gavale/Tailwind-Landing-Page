@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Tailwind Hero Landing Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <nav class="sticky top-0 z-50 bg-white flex container mx-auto">
+        <div class="text-2xl font-bold">
+            <i class="fa-etch fa-solid fa-star"></i>
+            Project
+        </div>
+        <ul class="ml-auto mt-3 flex gap-6 text-gray-700">
+            <li class="hover:text-amber-600"><a href="#">Products</a></li>
+            <li class="hover:text-amber-600"><a href="#">Solutions</a></li>
+            <li class="hover:text-amber-600"><a href="#">Resources</a></li>
+            <li class="hover:text-amber-600"><a href="#">Pricing</a></li>
+            <li class="font-bold"><a href="#">Log in</a></li>
+        </ul>
+        <div class="ml-3 mt-2">
+            <button class=" bg-black px-5 py-1 text-white hover:bg-blue-700">
+                Get AI free
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <hero class="flex container mx-auto">
+        <div class="bg-gradient-to-b to-white from-orange-100 w-full h-130 mt-4">
+            <div class="mt-1">
+                <h1 class="flex justify-center text-3xl font-bold">Write, plan, share.</h1>
+
+                <h1 class="flex justify-center text-3xl font-bold">With AI at your side.</h1>
+
+                <p class="flex justify-center mt-3 text-gray-600">It is the connected workspace where better, faster
+                    work happens. Now
+                    with AI.</p>
+                <div class="flex gap-1 justify-center mt-10">
+                    <button class="bg-black text-white px-4 py-1">Get AI free
+                        <i class="fa-solid fa-arrow-right-long"></i></button>
+                    <button class="bg-blue-500 hover:bg-blue-700 text-white px-4 py-1">Request a demo</button>
+                </div>
+
+                <!-- Dashboard Preview Section -->
+                <div class="relative flex ml-10 mt-10 w-full h-[450px]">
+
+                    <!-- 1.Floating Cards in Tailwind CSS -->
+                    <div
+                        class="absolute top-1/2 left-0 -translate-y-1/2 z-10 w-50 h-15 rounded overflow-hidden shadow-lg shadow-blue-800 bg-white">
+
+                        <div class="flex gap-1 ml-1">
+                            <div class="ml-1"><i class="fa-slab fa-regular fa-clipboard "></i></div>
+                            <div class="font-bold">Tasks</div>
+                        </div>
+                        <div class="text-gray-600 ml-2">
+                            <p class="hover:text-green-600">12 tasks completed today</p>
+                        </div>
+                    </div>
+                    <!--  -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-100 z-0">
+                        <img src="./images/heroimg.avif" class="rounded-xl">
+                    </div>
+
+                    <!-- 2.Floating Cards in Tailwind CSS -->
+                    <div>
+                        <div
+                            class="absolute top-10 right-20 z-10 w-35 h-15 rounded overflow-hidden shadow-lg shadow-green-800 bg-white">
+                            <div class="flex gap-1 ml-1">
+                                <div class="ml-1 "><i class="fa-sharp fa-regular fa-square-check bg-green-200"></i>
+                                </div>
+                                <div class="font-bold">Project Status</div>
+                            </div>
+                            <div class="text-green-600 ml-2">
+                                <p class="hover:text-green-700">On track</p>
+                            </div>
+                        </div>
+                        <!--  -->
+
+                        <!-- 2.Floating Cards in Tailwind CSS -->
+                        <div class="flex items-center gap-3 mt-10">
+                            <div
+                                class="absolute bottom-10 right-12 z-10 w-auto rounded overflow-hidden shadow-lg shadow-green-800 bg-white">
+                                <div class="flex gap-1 ml-1">
+
+                                    <div class="font-bold">Team Activity</div>
+                                </div>
+                                <div class="flex ml-1">
+                                    <div class="w-10"><img src="./images/customer1.jpg"></div>
+                                    <div class="w-10"><img src="./images/customer2.jpg"></div>
+                                    <div class="w-10"><img src="./images/customer3.jpg"></div>
+                                    <div>
+                                        <p>+5 online</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <!-- Fixed Chat Widget -->
+                            <div class="fixed bottom-6 right-6 z-50">
+                                <div class="flex bg-black w-10 h-10 text-white justify-center items-center">
+                                    <i class="fa-regular fa-comment"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </hero>
+</body>
+
+</html>
